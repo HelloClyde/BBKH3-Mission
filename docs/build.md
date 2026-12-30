@@ -11,6 +11,18 @@ git -C sdk checkout --detach 89f797e1350f5f4c9fd01f01afbbf859acce9504
 
 `prepare.py` 检出固定的 H2 工程及 GBA 测试工具，通过 H2 的准备脚本生成基础代码和 30 张小地图，再应用 H3 的地址变换和差异补丁。逐一校验 125 个源文件和小地图。生成目录不纳入 Git。修改原生代码后重新准备前请先保存自己的改动。
 
+## CI 打包
+
+在 prepare.py 后、build.py 前运行以下命令即可使用与 CI 相同的 HD02 和图标。运行 build.py 后执行 python -B package.py，输出位于 build/release。
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+curl.exe -fL -o build/HD02-inputs.zip https://github.com/HelloClyde/BBKH3-Mission/releases/download/v0.11.0/HD02-inputs.zip
+python -B package.py --extract
+```
+
+CI 还使用固定版本的 Noto Sans CJK SC 字体。普通构建提供临时制品，版本标签发布同一构建的独立 BUA、完整 ZIP、源码和校验清单。
+
 ## 自备资源
 
 已有 HD02 时跳过转换，将文件复制到 `dist/Mission/MISSION.HD` 即可测试。R11 本地测试文件的 SHA-256 为 `3f6234e3219724581ed426829a581c2fc32335304e2890c7d6fcb3e814151287`。
@@ -26,7 +38,7 @@ python -B assemble.py
 
 ## 验证
 
-CI 构建程序并通过 SDK 对比 ELF、BUA 标题、编号、入口、长度及校验值。另用指令模型检查 MXU 输出的 65536 种 RGB565 颜色。CI 不上传游戏二进制。以下模拟测试需本地 HD02，使用内存文件和普通显示路径。
+CI 构建程序并通过 SDK 对比 ELF、BUA 标题、编号、入口、长度及校验值。另用指令模型检查 MXU 输出的 65536 种 RGB565 颜色。CI 运行 test_mission.py 验证启动、存读档和退出。以下模拟测试需本地 HD02，使用内存文件和普通显示路径。
 
 ```powershell
 python -B test_mission.py

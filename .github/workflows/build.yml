@@ -10,7 +10,7 @@ permissions:
 jobs:
   build:
     runs-on: windows-2022
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       PYTHONUTF8: '1'
     steps:
@@ -23,7 +23,14 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r sdk/requirements-test.txt
       - run: python -B prepare.py
-      - name: Build and validate BUA locally on runner
+      - name: Fetch and verify HD02 resources
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force build | Out-Null
+          curl.exe -fL --retry 2 -o build/HD02-inputs.zip https://github.com/HelloClyde/BBKH3-Mission/releases/download/v0.11.0/HD02-inputs.zip
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -B package.py --extract
+      - name: Build and validate BUA
         shell: pwsh
         run: |
           $env:H3_TOOLCHAIN = ./sdk/scripts/setup-toolchain.ps1
@@ -34,15 +41,20 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python -B test_mxu.py
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          $files = 'dist/使命.bua'
-          $files | ForEach-Object { (Get-FileHash -LiteralPath $_).Hash.ToLower() + "  $_" } | Set-Content -Encoding utf8NoBOM SHA256SUMS.txt
-          Get-Content SHA256SUMS.txt
+      - name: Simulate launch, saves, reload and exit
+        run: python -B test_mission.py
+      - name: Package and verify installation ZIP
+        run: python -B package.py
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: H3-build-checksums
-          path: SHA256SUMS.txt
+          name: H3-Mission
+          path: |
+            build/release/BBKH3-Mission.bua
+            build/release/BBKH3-Mission-full.zip
+            build/release/SHA256SUMS.txt
+          compression-level: 0
           if-no-files-found: error
-  source-release:
+  release:
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
     needs: build
     runs-on: ubuntu-latest
@@ -52,11 +64,17 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Publish port source only
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: H3-Mission
+          path: publish
+      - name: Publish verified build and source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-          git archive --prefix=BBKH3-Mission/ --format=zip -o BBKH3-Mission-source.zip HEAD
-          sha256sum BBKH3-Mission-source.zip > SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "BBKH3-Mission $GITHUB_REF_NAME" --notes-file docs/RELEASE.md BBKH3-Mission-source.zip SHA256SUMS.txt
+          git archive --prefix=BBKH3-Mission/ --format=zip -o publish/BBKH3-Mission-source.zip HEAD
+          cd publish
+          sha256sum -c SHA256SUMS.txt
+          sha256sum BBKH3-Mission-source.zip >> SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "BBKH3-Mission $GITHUB_REF_NAME" --notes-file ../docs/RELEASE.md BBKH3-Mission-source.zip BBKH3-Mission.bua BBKH3-Mission-full.zip SHA256SUMS.txt
