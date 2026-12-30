@@ -1,0 +1,1156 @@
+{
+ "compat/data_layout.h": [
+  "eeb6d838a90b25aa9131870562577b5e6b854f06053e671d023ae61ab7d7ac44",
+  []
+ ],
+ "compat/initial_data.c": [
+  "6351f8672a4e69b8f224e182f02fa52a9109da3abed872e9fd9e1d3320776e92",
+  []
+ ],
+ "compat/scalar_types.h": [
+  "6ab96dfc5337a0005f3d01f1db28258bca2657a88ced7c2e3e6195420e5bbfe6",
+  []
+ ],
+ "game/audio/playback.c": [
+  "6168e7d1c33628e1298dbcb51e687b08319a46ee6e713db5cd39e5f13fbdd7fe",
+  []
+ ],
+ "game/audio/playback.h": [
+  "6353df5f193088f1ec8e3b7d1c9dcb0c405ac455a674b611c0c83a466e4c6852",
+  []
+ ],
+ "game/character/actor_record.h": [
+  "8234cacb48bd96b308786832fc77a3a527af19b67dcdeaf314154ace0a7bf645",
+  []
+ ],
+ "game/character/equipment_attributes.c": [
+  "952c7846285fefedf138262baa8a53083ca4b4429b972f72fbb4b527c7b90805",
+  []
+ ],
+ "game/character/equipment_attributes.h": [
+  "af14979b2a251d732f0883ddbece5d7a8aa1c21a1c711d653774085d2a0bc0cb",
+  []
+ ],
+ "game/character/equipment_bonuses.c": [
+  "f065da08e410f1ab30c5a74cc24a15986ad5dc3433b14865607cf9c6b768ef77",
+  []
+ ],
+ "game/character/equipment_bonuses.h": [
+  "769fe25b4c5db80048e1286589cab100178eacde44cbe2e6314e9defb3978a07",
+  []
+ ],
+ "game/character/progression.c": [
+  "8aac0521f927a9a3e3f127eca4f2cb5849754e5102fd75e66662fb6115abebf5",
+  []
+ ],
+ "game/character/progression.h": [
+  "7d81cb48cd7a01168a963e92ca85344af34f66f24e5d05a8e23a8de61664159e",
+  []
+ ],
+ "game/character/regeneration.c": [
+  "7e446f5b538e38afdc32178b47cb3473540bcc52690e4e2e35cc4d72967932c7",
+  []
+ ],
+ "game/character/regeneration.h": [
+  "701a1a092db13b51b960a610d228fc3a688a7df300f527bf0d6dd315bddc09e1",
+  []
+ ],
+ "game/character/stats.c": [
+  "af16ac2f7e85ac990b8f4a0d31bf9d281ffca17b8be9c21e3e7ebcb4a80792ad",
+  []
+ ],
+ "game/character/stats.h": [
+  "d8672dee848e8212259498de38718430e0de90309d44956a692222ac29164749",
+  []
+ ],
+ "game/combat/damage.c": [
+  "94a289528c01cea87d9f1af564a1b9e0cc71c03a530c3682a71edad4af6e564a",
+  []
+ ],
+ "game/combat/damage.h": [
+  "bd2e86b3a9e21aa2c89276ad0ad35f59fb2e2e185413c69a9f80963e7120b910",
+  []
+ ],
+ "game/combat/enemies.c": [
+  "bec9842f8ae185d350bb60e2e5d8fd53c5f417afa5535b82f306a255d7729a58",
+  [
+   [
+    4,
+    4,
+    "#include \"port.h\"\n"
+   ],
+   [
+    407,
+    408,
+    "    actor_apply_death_penalty(0x104c6620);\n"
+   ],
+   [
+    602,
+    602,
+    "                    cache_enemy((const uint16_t *)sprite_descriptor);\n"
+   ]
+  ]
+ ],
+ "game/combat/enemies.h": [
+  "73e1bc6191f8b6d7b1c67cee615cc89dcdd8bee91ceb7e631b8a75ffab7aed8f",
+  []
+ ],
+ "game/combat/player.c": [
+  "0a52b57bb1c45fd88871a438e5c8e9de7d34c6916539f991818dc162750aa385",
+  [
+   [
+    138,
+    140,
+    "            actor_award_experience(0x104c6620, enemy_address);\n            actor_try_level_up(0x104c6620);\n"
+   ]
+  ]
+ ],
+ "game/combat/player.h": [
+  "89061850060ef06316c7fe095cd3f636b11aa265f57bf20ac2747af8c5c7b2f7",
+  []
+ ],
+ "game/combat/targeting.c": [
+  "d393756ff53e97d83ca857e96af099a2b626d367ae13acb48ddd3d5ba573c4e1",
+  []
+ ],
+ "game/combat/targeting.h": [
+  "c425b634f37f79c20e6d112e3b63174f04f171c0141cfc9105ccc8c7ead4bd04",
+  []
+ ],
+ "game/core/configuration.c": [
+  "e93fc1c6c0d35531d7a355a27d0d0238324af252cfc41a69856eda89e993ca39",
+  []
+ ],
+ "game/core/configuration.h": [
+  "7f7c79e497fb86b4577a3a79ebb28aba6f74b1475aac7442fe16d0436e0ec58e",
+  []
+ ],
+ "game/core/control_bindings.c": [
+  "31bcbafa1d197855eb520c184ea12e581d6556fe7c746e11762686345deff626",
+  []
+ ],
+ "game/core/control_bindings.h": [
+  "e0c9aad7454335e3694390c2cd0f6d30193dd2e765230b41826dced22f98efab",
+  []
+ ],
+ "game/core/events.c": [
+  "079dcf6186a79126610f0fd4528a15b6a8cb4000c9ddec9ea2149cb7c2c1536a",
+  []
+ ],
+ "game/core/events.h": [
+  "f65b9655b41776b8240c3ec68518dd160499a8d1fbe2d8f146e53985b045462b",
+  []
+ ],
+ "game/core/lifecycle.c": [
+  "eb159454e160fcb9b904e5be4ad8671d2a91a4075847e2d69299bdd74c198cfb",
+  []
+ ],
+ "game/core/lifecycle.h": [
+  "177775352d28f5e8688d3cea6a1ba7c36e67c6b3004c17b5dc76c03196128be1",
+  []
+ ],
+ "game/core/session.c": [
+  "3ae45c32002c4480c277f6e4c2b501ce737a0b9d7249fb9dbdf2b7dad3382f9a",
+  [
+   [
+    44,
+    44,
+    "    warm_world();\n"
+   ],
+   [
+    72,
+    72,
+    "    world_time_reset();\n"
+   ],
+   [
+    97,
+    100,
+    "                U begin=h3_ticks(),before=pack_bytes,calls=pack_reads;\n                U steps=world_due();\n                session_term=0;\n                profile_begin();\n                for(U i=0;i<steps;i++){\n                    g_frame_counter++;\n                    if(g_frame_counter == -0x15a0)g_frame_counter=1;\n                    logic_steps++;\n                    /* Dismiss after 67 logic ticks (~2 s), even if the\n                       player is idle or multiple updates share a frame. */\n                    if(g_persistence_savegame_state_previous==1 &&\n                       ++g_ui_character_state_part>=67){\n                        g_ui_character_state_part=0;\n                        g_persistence_savegame_state_previous=0;\n                        session_term=1;\n                    }\n                    session_term |= world_session_update();\n                    if(g_script_error || g_map_redraw_required)break;\n"
+   ],
+   [
+    101,
+    103,
+    ""
+   ],
+   [
+    105,
+    105,
+    "                    sound_pump();\n"
+   ],
+   [
+    106,
+    106,
+    "                    sound_pump();\n"
+   ],
+   [
+    107,
+    107,
+    "                    if(pack_reads==calls && steps==1)world_prefetch();\n                    U dt=h3_ticks()-begin;\n                    if(dt>frame_peak_ticks)frame_peak_ticks=dt;\n                    if(pack_bytes-before>frame_peak_bytes)frame_peak_bytes=pack_bytes-before;\n                    if(pack_reads-calls>frame_peak_reads)frame_peak_reads=pack_reads-calls;\n                    world_time_sample();\n"
+   ],
+   [
+    178,
+    179,
+    "        actor_refresh_quick_items(0x104c6620);\n"
+   ],
+   [
+    245,
+    246,
+    "            skills_dialog_run(0x104c6620);\n"
+   ],
+   [
+    249,
+    250,
+    "            character_dialog_run(0x104c6620);\n"
+   ],
+   [
+    253,
+    254,
+    "            inventory_dialog_run(0x104c6620);\n"
+   ],
+   [
+    340,
+    341,
+    "                    session_index = skill_find_slot(skill_id, 0x104c6824, 0x14);\n"
+   ],
+   [
+    389,
+    393,
+    "        if (((int)*(short *)(shifted_value + 0x1046aad4) < (int)g_core_session_state_previous) &&\n            ((int)g_core_session_state_previous < *(short *)(shifted_value + 0x1046aad4) + 0x1a)) {\n            if (((int)*(short *)(shifted_value + 0x1046aad6) < (int)g_core_session_state) &&\n                ((int)g_core_session_state < *(short *)(shifted_value + 0x1046aad6) + 0x12)) {\n"
+   ],
+   [
+    546,
+    546,
+    "    world_time_reset();\n"
+   ]
+  ]
+ ],
+ "game/core/session.h": [
+  "2c6a49dd3cecc4f85c14b772dbf3b2afeb7eb95b27ae0ddc574f4c944dcd2d0d",
+  []
+ ],
+ "game/items/crafting.c": [
+  "346630143f09c2a08559b8fda6293a5e38bde94091c2c8e171c3283fbcac7a4f",
+  [
+   [
+    492,
+    494,
+    "                                    *(short *)(locals.destination_x * 4 + 0x1046acd0),\n                                    *(short *)(locals.destination_x * 4 + 0x1046acd2), canvas_next,\n"
+   ],
+   [
+    542,
+    543,
+    "                                                            0x1046b4bc);\n"
+   ],
+   [
+    1135,
+    1136,
+    "            item_upgrade_apply_result(actor_address, record_kind, 0x104c5920,\n"
+   ],
+   [
+    1156,
+    1157,
+    "            item_index = item_id_find_free(0x104c0fc0, 100);\n"
+   ],
+   [
+    1166,
+    1167,
+    "                item_upgrade_apply_result(actor_address, record_kind, 0x104c5920, item_index,\n"
+   ],
+   [
+    1168,
+    1169,
+    "                item_id_mark_used(0x104c0fc0, item_index);\n"
+   ],
+   [
+    1750,
+    1751,
+    "                    item_index = item_id_find_free(0x104c0fc0, 100);\n"
+   ],
+   [
+    1761,
+    1762,
+    "                        item_roll_synthesis_result(actor_address, 0x104c5920, item_index,\n"
+   ],
+   [
+    1763,
+    1764,
+    "                        item_id_mark_used(0x104c0fc0, item_index);\n"
+   ],
+   [
+    1774,
+    1775,
+    "            item_roll_synthesis_result(actor_address, 0x104c5920, locals.item_index & 0x3fff,\n"
+   ],
+   [
+    2254,
+    2255,
+    "        crafting_result = inventory_find_empty_record(0x104c55e8, 0x1e);\n"
+   ]
+  ]
+ ],
+ "game/items/crafting.h": [
+  "a656a45f35f37074638410d36bb56cbf9240add8b73aa7f3cf7c7b9a795dfa93",
+  []
+ ],
+ "game/items/equipment.c": [
+  "5fa8eee5471f0fd1e1fb095a5e45b0acad362ed5a2e568b06e46f21a8b10f076",
+  [
+   [
+    342,
+    343,
+    "    actor_refresh_quick_items(0x104c6620);\n"
+   ]
+  ]
+ ],
+ "game/items/equipment.h": [
+  "5874e226d64354c2eeb89de1a0956f9bcd8516495dcf3ac1768fb357df07d6d7",
+  []
+ ],
+ "game/items/generation.c": [
+  "899a482577bd7b1f366518a519a7fef4a753ea2c5c879cb3dc99a0540e35b14d",
+  [
+   [
+    47,
+    48,
+    "        item_id = item_id_find_free(0x104c0fc0, 100);\n"
+   ],
+   [
+    126,
+    127,
+    "                item_id_mark_used(0x104c0fc0, item_id);\n"
+   ]
+  ]
+ ],
+ "game/items/generation.h": [
+  "7da26f6a5007a99cc07a9b31d43ec2ec210aa5ef7f06f3a8a6dbc61f8ea9bbab",
+  []
+ ],
+ "game/items/inventory.c": [
+  "1019322d76bb0f63cd0f5971409c0c34a62e1eaa0f5ccecb32a11075cb3bfe0f",
+  [
+   [
+    325,
+    326,
+    "                    item_id_release(0x104c0fc0, item_id_next & 0xff);\n"
+   ],
+   [
+    474,
+    475,
+    "    item_value_next = inventory_find_item_in_container(0x104c6620, item_id, 1);\n"
+   ],
+   [
+    477,
+    478,
+    "        item_value_next = inventory_find_item_in_container(0x104c6620, item_id, 2);\n"
+   ]
+  ]
+ ],
+ "game/items/inventory.h": [
+  "cdf2a48a7088b578a60afd054f1250aeee5472de8cd369618e77c2fdbea0492e",
+  []
+ ],
+ "game/items/restocking.c": [
+  "cbddb8ba4237d583f3d2f5473ab306ad3341101b782011a4572a3aa4d3478e8e",
+  []
+ ],
+ "game/items/restocking.h": [
+  "3fceef3debe7d11155a5213e261aed631b9a5ea86f5eca72f9adb8b19df2c6ec",
+  []
+ ],
+ "game/network/trade.c": [
+  "2231fb196cdb324536dd7597263b533e614bdb551c63b71e361731aad10db36e",
+  [
+   [
+    1757,
+    1758,
+    "    item_id = item_id_find_free(0x104c0fc0, 100);\n"
+   ],
+   [
+    1766,
+    1767,
+    "            item_id_mark_used(0x104c0fc0, item_id);\n"
+   ],
+   [
+    1772,
+    1773,
+    "                    item_id_release(0x104c0fc0, item_id);\n"
+   ],
+   [
+    1778,
+    1779,
+    "                item_id_release(0x104c0fc0, item_id);\n"
+   ]
+  ]
+ ],
+ "game/network/trade.h": [
+  "36e5fd9eef972c9217913fd1c55f13cbd0c7003ff89ba50441b8bbc879151042",
+  []
+ ],
+ "game/persistence/savegame.c": [
+  "1f4016a8d279d91841a87bd7355df3cdb672d94174514eabcc32198548089748",
+  [
+   [
+    65,
+    66,
+    "    write_encoded(file_handle, (uint32_t)(0x104c6620), 0x2738);\n"
+   ],
+   [
+    107,
+    112,
+    "        write_encoded(file_handle, (uint32_t)(0x104aa790), 0x50);\n        write_encoded(file_handle, (uint32_t)(0x104c56a0), 0x280);\n        write_encoded(file_handle, (uint32_t)(0x10479b20), 0x4b0);\n        write_encoded(file_handle, (uint32_t)(0x104dc5f0), 800);\n        write_encoded(file_handle, (uint32_t)(0x104aa7f0), 0x78);\n"
+   ],
+   [
+    113,
+    120,
+    "        write_encoded(file_handle, (uint32_t)(0x104795a0), 200);\n        write_encoded(file_handle, (uint32_t)(0x1047e830), 0x28);\n        write_encoded(file_handle, (uint32_t)(0x104dc910), 0x730);\n        write_encoded(file_handle, (uint32_t)(0x104c5310), 0x38e);\n        write_encoded(file_handle, (uint32_t)(0x104c65b0), 100);\n        write_encoded(file_handle, (uint32_t)(0x104df790), 0x50);\n        write_encoded(file_handle, (uint32_t)(0x1047e7e0), 0x4e);\n"
+   ],
+   [
+    134,
+    135,
+    "        write_encoded(file_handle, (uint32_t)(0x104c0fc0), 100);\n"
+   ],
+   [
+    400,
+    401,
+    "    savegame_decode_bytes(0x104c6620, 0x2738);\n"
+   ],
+   [
+    482,
+    483,
+    "        savegame_decode_bytes(0x104aa790, 0x50);\n"
+   ],
+   [
+    484,
+    485,
+    "        savegame_decode_bytes(0x104c56a0, 0x280);\n"
+   ],
+   [
+    486,
+    487,
+    "        savegame_decode_bytes(0x10479b20, 0x4b0);\n"
+   ],
+   [
+    488,
+    489,
+    "        savegame_decode_bytes(0x104dc5f0, 800);\n"
+   ],
+   [
+    490,
+    491,
+    "        savegame_decode_bytes(0x104aa7f0, 0x78);\n"
+   ],
+   [
+    496,
+    497,
+    "        savegame_decode_bytes(0x104795a0, 200);\n"
+   ],
+   [
+    498,
+    499,
+    "        savegame_decode_bytes(0x1047e830, 0x28);\n"
+   ],
+   [
+    500,
+    501,
+    "        savegame_decode_bytes(0x104dc910, 0x730);\n"
+   ],
+   [
+    502,
+    503,
+    "        savegame_decode_bytes(0x104c5310, 0x38e);\n"
+   ],
+   [
+    504,
+    505,
+    "        savegame_decode_bytes(0x104c65b0, 100);\n"
+   ],
+   [
+    506,
+    507,
+    "        savegame_decode_bytes(0x104df790, 0x50);\n"
+   ],
+   [
+    508,
+    509,
+    "        savegame_decode_bytes(0x1047e7e0, 0x4e);\n"
+   ],
+   [
+    512,
+    513,
+    "        savegame_decode_bytes(0x104c0fc0, 100);\n"
+   ]
+  ]
+ ],
+ "game/persistence/savegame.h": [
+  "1cc4befc6aea91a0a30fa5751db0c9c218024c7ae083671b14d0db7d341d1c87",
+  []
+ ],
+ "game/resources/archive.h": [
+  "c8350c66e40602bb0f5c9dcbb04378c5eebc470f33a10e1f2b6b6d52a690f4a6",
+  []
+ ],
+ "game/resources/images.h": [
+  "154aa9cc367ce05e8d43484f249334659c163d0d78a03d81bfc08f2b631da46f",
+  []
+ ],
+ "game/resources/records.c": [
+  "375f3bb8e2acf7e8221fd5641dea1357bd3027f23d3945a2f51d221b8873062b",
+  []
+ ],
+ "game/resources/records.h": [
+  "75610127fd874a5fef7e479ed4f4aaafa7aa4961684ff3a2e4693d099d29d73c",
+  []
+ ],
+ "game/script/execution.c": [
+  "f34f82204c2c128140e1059630ea52598253ca0b111b2a9334d40bd8cdc53200",
+  []
+ ],
+ "game/script/execution.h": [
+  "e3e6d2177a6900b345e02f334b2c6d677df001e41353c4dce47e4bde0448687b",
+  []
+ ],
+ "game/script/opcodes_flow.c": [
+  "18addb84a98dc3eba75ad10de66136920f5ad5c87b12696640b71e4af1f0c21b",
+  []
+ ],
+ "game/script/opcodes_flow.h": [
+  "c16e12afd115cb5af7aa3512c2770a9f3ab85662ddc3a4a93b82263626c87170",
+  []
+ ],
+ "game/script/opcodes_world.c": [
+  "053547fba5155ded4a1dc225c5a58cde3e9f6a1f4dd9dc4f3436412d8f3d4929",
+  [
+   [
+    1274,
+    1275,
+    "            (uint8_t *)shop_dialog_run(0x104c6620, (uint32_t)(uint8_t)(opcodes_world_term + 0xb));\n"
+   ],
+   [
+    1439,
+    1440,
+    "        actor_award_scaled_experience(0x104c6620, locals.substitutions[0] / item_id & 0xffff);\n"
+   ],
+   [
+    1493,
+    1494,
+    "    opcodes_world_result = upgrade_dialog_run(0x104c6620);\n"
+   ],
+   [
+    1507,
+    1508,
+    "    opcodes_world_result = upgrade_dialog_run(0x104c6620);\n"
+   ],
+   [
+    1664,
+    1665,
+    "    opcodes_world_term_next = inventory_remove_item_by_id(0x104c6620, locals.item_id[0], 1, 1);\n"
+   ],
+   [
+    1837,
+    1838,
+    "    opcodes_world_result = storage_dialog_run(0x104c6620);\n"
+   ],
+   [
+    1905,
+    1906,
+    "            inventory_remove_item_by_id(0x104c6620, locals.item_id[0], 1,\n"
+   ],
+   [
+    2208,
+    2208,
+    "        g_ui_character_state_part = 0;\n"
+   ],
+   [
+    2481,
+    2483,
+    "    actor_rebuild_derived_stats(0x104c6620);\n    opcodes_world_result = actor_apply_equipment_special_bonuses(0x104c6620, '\\0', '\\x01');\n"
+   ]
+  ]
+ ],
+ "game/script/opcodes_world.h": [
+  "22d7355ff3900fce05dfa4b47df983dfa7a41942714ac1db01f876f2819a8087",
+  []
+ ],
+ "game/skills/casting.c": [
+  "4d04b5f4a2bbb876ac63884ac704ea1cc5f4d7a1477835048adfc02c61d69f69",
+  []
+ ],
+ "game/skills/casting.h": [
+  "be62a28bfb97db913e15616c7502d8b48ccbfc308ee6fb0c46c29f0efa67ce9e",
+  []
+ ],
+ "game/skills/effects.c": [
+  "8ab79c7e76b8268b623daa3ee7aba5d35e7acff0dede7a47d26e1eaba775a481",
+  []
+ ],
+ "game/skills/effects.h": [
+  "c9204b03bf16876bfe54fa5c0bc74fa701bade3537763f74ab1662d5ea8fc542",
+  []
+ ],
+ "game/skills/learning.c": [
+  "2850892a59b8d7d6049231f2199cb71d13d0f7d0b2453edfa05c24963366321a",
+  [
+   [
+    648,
+    649,
+    "                            if (((*(short *)(text_length + 0x1046aad4) < learning_term_saved) &&\n"
+   ],
+   [
+    650,
+    653,
+    "                                  *(short *)(text_length + 0x1046aad4) + 0x1a)) &&\n                                ((*(short *)(text_length + 0x1046aad6) < shifted_value &&\n                                  (shifted_value < *(short *)(text_length + 0x1046aad6) + 0x12))))\n"
+   ],
+   [
+    808,
+    810,
+    "                                       *(short *)(locals.destination_x * 4 + 0x1046af60),\n                                       *(short *)(locals.destination_x * 4 + 0x1046af62),\n"
+   ]
+  ]
+ ],
+ "game/skills/learning.h": [
+  "4112ce5ef2aecde9c2e5d9aeb7336766d0a1b314a2345185acd78a9e6581fc06",
+  []
+ ],
+ "game/ui/character.c": [
+  "109cbe8865f53991565e7a10dafa09db583abbf791eced0c5125dadba541b0d1",
+  [
+   [
+    120,
+    125,
+    ""
+   ],
+   [
+    543,
+    544,
+    "                            if (((*(short *)(shifted_value + 0x1046aad4) < character_term_limit) &&\n"
+   ],
+   [
+    545,
+    547,
+    "                                  *(short *)(shifted_value + 0x1046aad4) + 0x1a)) &&\n                                ((*(short *)(shifted_value + 0x1046aad6) < character_term_part &&\n"
+   ],
+   [
+    548,
+    549,
+    "                                   *(short *)(shifted_value + 0x1046aad6) + 0x12))))\n"
+   ]
+  ]
+ ],
+ "game/ui/character.h": [
+  "41ead9be78965e375558761f7dcbe02672d052f9a14de48dfe6c8c54be352fb5",
+  []
+ ],
+ "game/ui/character_creation.c": [
+  "0f82e27e4a997b17dda43a0e89cecae23c4156cf03ad65e2b3d33c4738a14343",
+  []
+ ],
+ "game/ui/character_creation.h": [
+  "e647a887f62cd9f3d7c42b6f5052919b6ac5fa67bc79e9369bb42188fc859b69",
+  []
+ ],
+ "game/ui/character_numbers.c": [
+  "7b816d0927a223c063223f8d7b23d502a5e12a5bf30a849e4d6d25493d62773a",
+  []
+ ],
+ "game/ui/character_numbers.h": [
+  "291136ff8b5fb95870d044f6b37423f7dafceea86ab2309ffb6af28f1186b445",
+  []
+ ],
+ "game/ui/dialogs.c": [
+  "e97fcfe24a5b6aba3b904e3e6e15c2c18a9b1542f45ba605e504ff5c36e2db40",
+  []
+ ],
+ "game/ui/dialogs.h": [
+  "636d08f4319dc3487b908823c6a4b5ca712470b143a8cb979153c88e8b691683",
+  []
+ ],
+ "game/ui/hud.c": [
+  "d45745c966cfbef8093aac283081e896815528b1a2f4739627526165bec96540",
+  [
+   [
+    147,
+    148,
+    "            actor_adjust_experience(0x104c6620, (&g_ui_quests_state_part)[shifted_value]);\n"
+   ]
+  ]
+ ],
+ "game/ui/hud.h": [
+  "7711b7dc19cc4ea3695c5ebf26480fe711aca4f8202190c1c8a9880e5db0e512",
+  []
+ ],
+ "game/ui/inventory.c": [
+  "f43e7ca7bbfda1d66b99d570dbf3105e2729b14789da606ff77d118253bc7aa2",
+  [
+   [
+    461,
+    462,
+    "                                    if (((*(short *)(shifted_value + 0x1046aad4) < height) &&\n"
+   ],
+   [
+    463,
+    465,
+    "                                          *(short *)(shifted_value + 0x1046aad4) + 0x1a)) &&\n                                        ((*(short *)(shifted_value + 0x1046aad6) < detail_mode &&\n"
+   ],
+   [
+    466,
+    467,
+    "                                           *(short *)(shifted_value + 0x1046aad6) + 0x12))))\n"
+   ],
+   [
+    1437,
+    1438,
+    "                                    *(short *)(locals.saved_value_next * 4 + 0x1046adfe);\n"
+   ],
+   [
+    1440,
+    1441,
+    "                                source_x = *(short *)(locals.saved_value_next * 4 + 0x1046adfc);\n"
+   ],
+   [
+    2757,
+    2758,
+    "                                destination_y = *(short *)(locals.saved_value * 4 + 0x1046aec2);\n"
+   ],
+   [
+    2759,
+    2760,
+    "                                source_x = *(short *)(locals.saved_value * 4 + 0x1046aec0);\n"
+   ],
+   [
+    4000,
+    4001,
+    "                                destination_x_next = *(short *)(destination_y + 0x1046ac34);\n"
+   ]
+  ]
+ ],
+ "game/ui/inventory.h": [
+  "c5f3080b1b066bd728aa6deca0169391a9c7efba561677305428a872a9dcae42",
+  []
+ ],
+ "game/ui/map_view_control.h": [
+  "94319031a48f6c58d0f6447723a87a0efee05c69389e45ef212972d12037d138",
+  []
+ ],
+ "game/ui/quests.c": [
+  "4389191a5fa2658801d0451fc22ac6fbe1bff1cd3f5c01e47f39c185da19cbf4",
+  [
+   [
+    286,
+    289,
+    "                        if (((*(short *)(shifted_value + 0x1046aad4) < text_length) &&\n                             (text_length < *(short *)(shifted_value + 0x1046aad4) + 0x1a)) &&\n                            ((*(short *)(shifted_value + 0x1046aad6) < quest_term_candidate &&\n"
+   ],
+   [
+    290,
+    291,
+    "                               *(short *)(shifted_value + 0x1046aad6) + 0x12))))\n"
+   ],
+   [
+    601,
+    602,
+    "                            0x1046a630, '\\0', canvas_next, '\\0', 1);\n"
+   ],
+   [
+    609,
+    610,
+    "                            0x1046a620, '\\0', canvas_next, '\\0', 1);\n"
+   ]
+  ]
+ ],
+ "game/ui/quests.h": [
+  "6803f81b430b0cca980f677c2b864e0e52a939792b9ef8f121e17dfceb8b5805",
+  []
+ ],
+ "game/ui/save_slots.c": [
+  "b1216e7591722a0e3475166af1cfe64e09230af1fdb134dc4a2b20efca58fee7",
+  [
+   [
+    4,
+    4,
+    "#include \"port.h\"\n"
+   ],
+   [
+    16,
+    17,
+    "\n"
+   ],
+   [
+    18,
+    20,
+    "typedef struct {unsigned ready; char label[80];} Summary;\nstatic Summary summaries[12];\nstatic U warm_slot,warm_label;\nvoid slots_reset(void){\n    memset(summaries,0,sizeof(summaries));warm_slot=warm_label=0;menu_font_reset();\n}\nstatic Summary *summary(U index){\n    Summary *s=summaries+index-1;\n    if(s->ready)return s;\n    s->ready=1;string_copy(s->label,&k_ui_save_slots_data);\n    char path[56];\n    save_slot_format_path(index,(U)path);\n    U f=h1_gui->file_open((U)path,0x1046a72c);\n    if(!f)return s;\n    uint8_t buf[152];\n    U n=h1_gui->file_read((U)buf,1,sizeof(buf),f);\n    h1_gui->file_close(f);\n    if(n<16)return s;\n    U off=memcmp(buf,\"VERSION\",7)?28:44;\n    if(n<off+108)return s;\n    savegame_decode_bytes((int)(buf+off),28);\n    savegame_decode_bytes((int)(buf+off+28),80);\n    char level[12];\n    uint16_t value;\n    memcpy(s->label,buf+off+12,16);s->label[16]=0;\n    memcpy(&value,buf+off+28,2);\n    h1_gui->integer_format(value,(U)level,10);\n    string_append(s->label,&k_ui_save_slots_data_next);\n    string_append(s->label,level);\n    string_append(s->label,&k_ui_save_slots_data_previous);\n    string_append(s->label,&k_ui_save_slots_data_candidate);\n    return s;\n}\nint slots_idle(void){\n    if(warm_slot<12)summary(++warm_slot);\n    else if(warm_label<12)cache_label(summaries[warm_label++].label);\n    else if(!menu_art_idle())return menu_font_idle();\n    return 1;\n}\n"
+   ],
+   [
+    262,
+    264,
+    "                               *(short *)(channel * 8 + 0x1046acfc),\n                               *(short *)(channel * 8 + 0x1046acfe), canvas, 0);\n"
+   ],
+   [
+    293,
+    294,
+    "static uint32_t save_slot_draw_summary(uint32_t canvas)\n"
+   ],
+   [
+    295,
+    375,
+    "    for(U i=1;i<=12;i++){\n        char *label=summary(i)->label;\n        int x=(i&1)?42:208;\n        x+=(155-6*string_length(label))/2;\n        h1_gui->text_draw_mode(x,70+21*((i-1)/2),(U)label,canvas,1);\n    }\n    return 13;\n"
+   ],
+   [
+    377,
+    380,
+    ""
+   ],
+   [
+    398,
+    427,
+    ""
+   ],
+   [
+    480,
+    480,
+    "        summaries[slot_index-1].ready=0;\n"
+   ],
+   [
+    485,
+    580,
+    ""
+   ]
+  ]
+ ],
+ "game/ui/save_slots.h": [
+  "07512dba50c7c983f0c4d0f46378e8db72b5bfd68f1a49004143d42cd92e1dca",
+  [
+   [
+    7,
+    7,
+    "void slots_reset(void);\n"
+   ]
+  ]
+ ],
+ "game/ui/settings.c": [
+  "8b3e2d7ad857db92d8423e1a6a631a187b79ad7ca98bc7afba6ba2e6f7d5eca6",
+  [
+   [
+    40,
+    41,
+    "    static const char *const names[]={\"主页\",\"左键\",\"右键\",\"搜索\"};\n"
+   ],
+   [
+    42,
+    43,
+    "    fill(p,117,49,328,127,p[Y(60)*PW+X(125)]);\n"
+   ],
+   [
+    50,
+    53,
+    "            for(int j=Y(y+5);j<Y(y+22);j++){\n                Pixel *line=p+j*PW;\n                for(int i=X(x+10);i<X(x+40);i++)line[i]=line[X(x+6)+i%4];\n"
+   ],
+   [
+    68,
+    69,
+    "        fill(p,31,134,86,28,p[Y(60)*PW+X(125)]);\n"
+   ],
+   [
+    237,
+    237,
+    "            settings_cache(1);\n"
+   ],
+   [
+    735,
+    738,
+    "                            for(int y=Y(76);y<Y(105);y++)\n                                copy_pixels(surfaces[canvas_next].p+y*PW+X(31),\n                                            surfaces[canvas].p+y*PW+X(31),X(117)-X(31));\n"
+   ],
+   [
+    947,
+    947,
+    "            settings_cache(0);\n"
+   ]
+  ]
+ ],
+ "game/ui/settings.h": [
+  "e333f36c020242fd58c85cffe5599ff7b26436d1e2d858cf40ae77ee53d49493",
+  []
+ ],
+ "game/ui/settings_layout.h": [
+  "21684e313d66a1783a40c544ed6481ec6566247e24cf80e8391dc4c49afc7214",
+  []
+ ],
+ "game/ui/story.c": [
+  "5bd1958917e3c73de59a2aec1b7266df62ac0556b894b1d1c4efc94ffd420221",
+  []
+ ],
+ "game/ui/story.h": [
+  "ccc94439c0ec17d20ea25ba0a25443e4d25e03c287b30465aacf5163087c908c",
+  []
+ ],
+ "game/ui/system_menu.c": [
+  "43fbcb10dd53c9d0bf749536d8019518e830e176cdae267386816d3109e9103b",
+  [
+   [
+    122,
+    123,
+    "                        if (((*(short *)(shifted_value + 0x1046aad4) < system_menu_term_next) &&\n"
+   ],
+   [
+    124,
+    126,
+    "                              *(short *)(shifted_value + 0x1046aad4) + 0x1a)) &&\n                            ((*(short *)(shifted_value + 0x1046aad6) < system_menu_term_previous &&\n"
+   ],
+   [
+    127,
+    128,
+    "                               *(short *)(shifted_value + 0x1046aad6) + 0x12))))\n"
+   ]
+  ]
+ ],
+ "game/ui/system_menu.h": [
+  "440d145180597349c7afe15dda23c33d59667241e62e38f767ce898d4873c0d8",
+  []
+ ],
+ "game/ui/title.c": [
+  "99af330b199a1e85c8c53108291f75b70a1b4534b81b9421e0498b4c1d92349e",
+  [
+   [
+    210,
+    210,
+    "        menu_release();\n"
+   ],
+   [
+    240,
+    240,
+    "        menu_prepare();\n        slots_reset();\n"
+   ],
+   [
+    243,
+    243,
+    "\n"
+   ]
+  ]
+ ],
+ "game/ui/title.h": [
+  "8ed34d15b559f8fce1caa740318b965ddb16b049ef459751ed236b36bbb1bbde",
+  []
+ ],
+ "game/world/geometry.c": [
+  "7d8164f76164a1fb89e0e8111cd12566b09b73262c3584efd27b242b5673c4da",
+  []
+ ],
+ "game/world/geometry.h": [
+  "04841577f474178c775d5124b2880a454e8dbee3348b2c9bec365b6a6d8bde7b",
+  []
+ ],
+ "game/world/loot.c": [
+  "bb086070ae32fba2a5b913cab854101553a5625aa354a6bc33230951509acb7c",
+  []
+ ],
+ "game/world/loot.h": [
+  "0fc6da6ceb7656ad843ee95a2e7df096d01311ecefc9209fe68859575bb23461",
+  []
+ ],
+ "game/world/map_loading.c": [
+  "e0ff46a3f9ffc05224440d9353a8b6800495d64788ee6f10906166c5ae322178",
+  [
+   [
+    56,
+    57,
+    "    sound_refill();\n"
+   ],
+   [
+    186,
+    186,
+    "                    warm_world();\n"
+   ]
+  ]
+ ],
+ "game/world/map_loading.h": [
+  "4dd17bbc6a2c24431d5f1872f571b20a22e7a2aec12b760291be2449eb59eb70",
+  []
+ ],
+ "game/world/minimap_markers.c": [
+  "9e3b3cf1ecbb79019307175efb17ecfad296ac96dcfbf9dde8009625ed9e386c",
+  []
+ ],
+ "game/world/minimap_markers.h": [
+  "71f38eec2b77395f4f886ee313d1d1e7017fb00c47c2883bddaa14d509c7ddd1",
+  []
+ ],
+ "game/world/movement.c": [
+  "e20a0aa3e2031cc53b432ddaf292ddca13e099128750d82d3d556495cfc2c7d5",
+  []
+ ],
+ "game/world/movement.h": [
+  "912435c8f4f3453e629cc7a8bdb2c1049d3adc774c7ab008a26c667adf42796c",
+  []
+ ],
+ "game/world/npcs.c": [
+  "00de4f05809d4d9a8c8c8afe7dbe3db460902073fc97e0f5791b6981904729cf",
+  []
+ ],
+ "game/world/npcs.h": [
+  "cd0f4c43e549d9e2bac69158e3669902b2e71a709447bf92adc688c3039577c5",
+  []
+ ],
+ "game/world/pathfinding.c": [
+  "22e142b5cb5c6e1b79eff33bbf0ed0f4f6767e4d0896874e83505b5e1fb7f3fb",
+  [
+   [
+    163,
+    164,
+    "                        path_find_node(0, locals.column, locals.row[0], 0x104dd040);\n"
+   ],
+   [
+    190,
+    191,
+    "                                    pathfinding_term_next = path_open_set_best(0x104dd040);\n"
+   ],
+   [
+    205,
+    206,
+    "                                                                      locals.row[0], 0x104dd040);\n"
+   ],
+   [
+    506,
+    507,
+    "    pathfinding_term = path_find_node(0, locals.column, locals.row, 0x104dd040);\n"
+   ],
+   [
+    509,
+    510,
+    "        pathfinding_term = path_find_node(0, locals.column, locals.row, 0x104be7c0);\n"
+   ],
+   [
+    638,
+    639,
+    "    tile_value = path_find_node(0, column_next, row_next, 0x104be7c0);\n"
+   ],
+   [
+    641,
+    642,
+    "        (pathfinding_term_limit = path_find_node(0, column_next, row_next, 0x104dd040),\n"
+   ],
+   [
+    772,
+    773,
+    "                                       *(short *)(search_nodes + 0x12), 0x104dd040);\n"
+   ],
+   [
+    775,
+    776,
+    "                                           *(short *)(search_nodes + 0x12), 0x104be7c0);\n"
+   ],
+   [
+    804,
+    805,
+    "                                          pathfinding_term_candidate[9], 0x104dd040);\n"
+   ],
+   [
+    808,
+    809,
+    "                                              pathfinding_term_candidate[9], 0x104be7c0);\n"
+   ]
+  ]
+ ],
+ "game/world/pathfinding.h": [
+  "c2263f47ae373c010563285a8009a6c152b8d4b2217ee9162b8ba79a77080792",
+  []
+ ],
+ "game/world/player_target.c": [
+  "add4297c4417ecfae0b9463ab5e93518a41b670d5f2f29aa0f3ae18da307fd84",
+  []
+ ],
+ "game/world/player_target.h": [
+  "e0bbff782cda4cea715bb88989aa20068bf685146ef51bfd8feb42d54082a5c0",
+  []
+ ],
+ "game/world/presentation.h": [
+  "9b3f30dc11852a0a8d0d77399ec2283330e02664d8b147538b28d5ac67e7fff7",
+  []
+ ],
+ "game/world/render_order.c": [
+  "197146c8a70348c2f70edaf53683ad21598459b1ac7055d8e5f5c5b7937b75d2",
+  []
+ ],
+ "game/world/render_order.h": [
+  "c4b0ea814d9a460da1101c3678b2667640109b32aa6d96b780b1fa0ea7ab5dab",
+  []
+ ],
+ "game/world/rendering.c": [
+  "449c5abb517ac7a0e811ea4918b773201fc644676d330ff071fa6e574e72f9f9",
+  [
+   [
+    673,
+    673,
+    "    /* Composite directly on the display buffer after the first full draw.\n       Keep the previous frame at the edges of scrolling diamond tiles. */\n    U draw_start=h3_ticks();\n    Pixel *saved_map=NULL;\n    if(g_map_canvas==1 && !g_map_redraw_required){\n        saved_map=surfaces[1].p;\n        surfaces[1].p=surfaces[0].p;\n    }\n"
+   ],
+   [
+    714,
+    715,
+    "    if(saved_map){\n        surfaces[1].p=saved_map;\n        dirty=1;\n        rendering_term=1;\n    } else rendering_term = (*h1_gui->canvas_copy)(0, g_map_canvas);\n    world_frames++;\n    world_ticks+=h3_ticks()-draw_start;\n"
+   ]
+  ]
+ ],
+ "game/world/rendering.h": [
+  "53013593e2246da2e4198543fe59e92ceee56cdda1c7aa593614946af59d2d43",
+  []
+ ],
+ "platform/api_tables.c": [
+  "9bd551f77e93a876681962931fc76130edef9ae27e14e65eaffc4d0b2e645550",
+  []
+ ],
+ "platform/api_tables.h": [
+  "1d935bc17d3ec5bc4e519563a9be6bb6b2bc64015c7cfaaf3d51c69d334d0fde",
+  []
+ ],
+ "runtime/float32.c": [
+  "1677698bfa2b66c22571071a31cb64aacc91b6d22a1e0127f053ff014e29957b",
+  []
+ ],
+ "runtime/float32.h": [
+  "c0bfecd8604db8c034e82c692b49eafd039ca66e96efa751adc5dd1f43df1c29",
+  []
+ ],
+ "runtime/float64.c": [
+  "2fd9b154aa5b06da3f85f58ccc102f7259c5028adff2809f893fc1259400ce5e",
+  []
+ ],
+ "runtime/float64.h": [
+  "00a3397398797f4c40c97296b8daa60bed2789285d2be9c300381895c0cd867b",
+  []
+ ],
+ "runtime/formatting.c": [
+  "838b3d9a7b25225eb0b13c6c5d807c09a290d1b329aee9e91875726af52e20bf",
+  []
+ ],
+ "runtime/formatting.h": [
+  "9d5532ce91e535abd1121106a9da153574ab38e5bd2a12acb9c2399a3e41e161",
+  []
+ ],
+ "runtime/math_functions.c": [
+  "369f8706bb2c7a2e9843ec26d4aa55f64c05644a97db6ca97a2d07b5cb019d0e",
+  []
+ ],
+ "runtime/math_functions.h": [
+  "83d6a8dbba633d975ae9ae1fcc3d90b15e3c2daf5139dd1e6be8b876a108b0de",
+  []
+ ],
+ "runtime/multiprecision.c": [
+  "6a378d646fa0459263acef7999e8dfd000b0bbc11b883d5d0831d766aaa8cec8",
+  [
+   [
+    1769,
+    1770,
+    "    locals.saved_value_5 = *(uint64_t *)(locals.saved_value + 0x10478c28);\n"
+   ]
+  ]
+ ],
+ "runtime/multiprecision.h": [
+  "242d92d8950d9b030cec0b391a92281687a636390221a82d6a119ae5aee16a9d",
+  []
+ ],
+ "runtime/strings.c": [
+  "b4c20e35f4fd509cbc6c8c33c7ea6e46037aabdc5b85c0315c85d09b545f1825",
+  []
+ ],
+ "runtime/strings.h": [
+  "2e2a9909c4dbe95e068511e9f555d323b58d3575802d87ade6e03d44cf042d1c",
+  []
+ ]
+}

@@ -1,0 +1,12 @@
+/build/
+/dist/
+/data/
+/native/
+/inputs/
+/vendor/
+*.bua
+*.SAV
+*.CFG
+*.log
+__pycache__/
+SHA256SUMS.txt
